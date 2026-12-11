@@ -1,23 +1,22 @@
-import carelanding from './landing.png';
-import carelogin from './login.png';
-import caredashboard from './dashboard.png';
-import careappointment from './appointment.png';
+import carelanding from '../../projects/project-placeholder.png';
+import carelogin from '../../projects/project-placeholder.png';
+import caredashboard from '../../projects/project-placeholder.png';
 
-import careadminappointment from './admin/appointment.png';
-import careadminbilling from './admin/billing.png';
-import careadmincashier from './admin/cashier.png';
-import careadmindoctor from './admin/doctor.png';
-import careadmininventory from './admin/inventory.png';
-import careadminpatient from './admin/patient.png';
-import careadminpharmacist from './admin/pharmacist.png';
-import careadminreceptionist from './admin/receptionist.png';
+import careadminappointment from '../../projects/project-placeholder.png';
+import careadminbilling from '../../projects/project-placeholder.png';
+import careadmincashier from '../../projects/project-placeholder.png';
+import careadmindoctor from '../../projects/project-placeholder.png';
+import careadmininventory from '../../projects/project-placeholder.png';
+import careadminpatient from '../../projects/project-placeholder.png';
+import careadminpharmacist from '../../projects/project-placeholder.png';
+import careadminreceptionist from '../../projects/project-placeholder.png';
 
 
-import caredoctordashboard from './doctor/dashboard.png';
-import caredoctorprofile from './doctor/profile.png';
+import caredoctordashboard from '../../projects/project-placeholder.png';
+import caredoctorprofile from '../../projects/project-placeholder.png';
 
-import carereceptionistdashboard from './receptionist/dashboard.png';
-import carereceptionistappointment from './receptionist/appointment.png';
+import carereceptionistdashboard from '../../projects/project-placeholder.png';
+import carereceptionistappointment from '../../projects/project-placeholder.png';
 
 
 export const careImages = [

@@ -1,37 +1,36 @@
-import motolinkImg from './admin-login.PNG';
-import motolinkdashbord from './dashboard.PNG';
-import motolinkinventory from './inventory.PNG';
-import motolinkinventorydetails from './inventory-details.PNG';
-import motolinkpos from './pos.PNG';
-import motolinktransaction from './transaction.PNG';
-import motolinkproduct from './product.PNG';
-import motolinkproductdetails from './product-details.PNG';
-import motolinkorder from './order.PNG';
-import motolinkcustomer from './customer.PNG';
-import motolinkpromo from './promo.PNG';
-import motolinkpromocreate from './promo-create.PNG';
-import motolinkservicelist from './service-list.PNG';
-import motolinkbooking from './booking.PNG';
-import motolinkservicelog from './service-log-details.PNG';
-import motolinkanalytics from './analytics.PNG';
-import motolinksalereport from './sale-report.PNG';
-import motolinkservicereport from './service-report.PNG';
-import motolinksettings from './settings.PNG';
+import motolinkImg from '../../projects/project-placeholder.png';
+import motolinkdashbord from '../../projects/project-placeholder.png';
+import motolinkinventory from '../../projects/project-placeholder.png';
+import motolinkinventorydetails from '../../projects/project-placeholder.png';
+import motolinkpos from '../../projects/project-placeholder.png';
+import motolinktransaction from '../../projects/project-placeholder.png';
+import motolinkproduct from '../../projects/project-placeholder.png';
+import motolinkproductdetails from '../../projects/project-placeholder.png';
+import motolinkorder from '../../projects/project-placeholder.png';
+import motolinkcustomer from '../../projects/project-placeholder.png';
+import motolinkpromo from '../../projects/project-placeholder.png';
+import motolinkpromocreate from '../../projects/project-placeholder.png';
+import motolinkservicelist from '../../projects/project-placeholder.png';
+import motolinkbooking from '../../projects/project-placeholder.png';
+import motolinkservicelog from '../../projects/project-placeholder.png';
+import motolinkanalytics from '../../projects/project-placeholder.png';
+import motolinksalereport from '../../projects/project-placeholder.png';
+import motolinkservicereport from '../../projects/project-placeholder.png';
+import motolinksettings from '../../projects/project-placeholder.png';
 
-import motolinkbookingform from './customer/booking-form.PNG';
-import motolinkcustomerbooking from './customer/booking.PNG';
-import motolinkcart from './customer/cart.PNG';
-import motolinkchecktout_form1 from './customer/checkout-Form.PNG';
-import motolinkchecktout_form2 from './customer/checkoutForm.PNG';
-import motolinkcontact from './customer/contact.PNG';
-import motolinkgarage from './customer/garage.PNG';
-import motolinkhelp_center from './customer/help-center.PNG';
-import motolinkmaintenance from './customer/maintenance.PNG';
-import motolinkschedule from './customer/schedule.PNG';
-import motolinkshop from './customer/shop.PNG';
-import motolinktroubleshooting from './customer/troubleshooting.PNG';
-import motolinkservices from './customer/services.PNG';
-
+import motolinkbookingform from '../../projects/project-placeholder.png';
+import motolinkcustomerbooking from '../../projects/project-placeholder.png';
+import motolinkcart from '../../projects/project-placeholder.png';
+import motolinkchecktout_form1 from '../../projects/project-placeholder.png';
+import motolinkchecktout_form2 from '../../projects/project-placeholder.png';
+import motolinkcontact from '../../projects/project-placeholder.png';
+import motolinkgarage from '../../projects/project-placeholder.png';
+import motolinkhelp_center from '../../projects/project-placeholder.png';
+import motolinkmaintenance from '../../projects/project-placeholder.png';
+import motolinkschedule from '../../projects/project-placeholder.png';
+import motolinkshop from '../../projects/project-placeholder.png';
+import motolinktroubleshooting from '../../projects/project-placeholder.png';
+import motolinkservices from '../../projects/project-placeholder.png';
 
 export const motolinkImages = [
     { img: motolinkshop, type: "public", caption: "Shop Landing Page" },
@@ -47,8 +46,6 @@ export const motolinkImages = [
     { img: motolinkcustomerbooking, type: "public", caption: "Customer Booking" },
     { img: motolinkbookingform, type: "public", caption: "Customer Booking Form" },
     { img: motolinkservices, type: "public", caption: "Shop Service Page" },
-    
-
 
     { img: motolinkImg, type: "admin", caption: "Admin Login Portal" },
     { img: motolinkdashbord, type: "admin", caption: "Admin Dashboard" },

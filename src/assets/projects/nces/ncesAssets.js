@@ -1,6 +1,6 @@
-import nceslogin from './login.PNG';
-import nceslist from './list.PNG';
-import ncesarchive from './archive.PNG';
+import nceslogin from '../../projects/project-placeholder.png';
+import nceslist from '../../projects/project-placeholder.png';
+import ncesarchive from '../../projects/project-placeholder.png';
 
 export const ncesImages = [
     { img: nceslogin, type: "admin", caption: "NCES Login Page" },

@@ -50,7 +50,7 @@ function HeroContent({ theme }) {
                 for Exceptional Experiences
             </h1>
             <p className={`mb-4 subhead position-relative ${isBlack ? 'text-light opacity-75' : 'text-dark'}`} style={{ zIndex: 1 }}>
-                I’m <span className="fw-bold">Ricthie Cantillas</span>,
+                I’m <span className="fw-bold">Firstname Lastname</span>,
                 a passionate full stack developer who loves building practical and creative solutions.
             </p>
 
@@ -82,13 +82,13 @@ function HeroContent({ theme }) {
                 <div className="row g-3">
                     <div className="col-6">
                         <div className={`p-3 rounded border ${isBlack ? 'bg-black border-secondary text-light' : 'bg-light border-light-subtle text-dark'}`}>
-                            <p className="mb-1 fw-bold fs-5">10+</p>
+                            <p className="mb-1 fw-bold fs-5">100+</p>
                             <p className="mb-0 small text-muted">Total Projects</p>
                         </div>
                     </div>
                     <div className="col-6">
                         <div className={`p-3 rounded border ${isBlack ? 'bg-black border-secondary text-light' : 'bg-light border-light-subtle text-dark'}`}>
-                            <p className="mb-1 fw-bold fs-5">15+</p>
+                            <p className="mb-1 fw-bold fs-5">100+</p>
                             <p className="mb-0 small text-muted">Technologies</p>
                         </div>
                     </div>

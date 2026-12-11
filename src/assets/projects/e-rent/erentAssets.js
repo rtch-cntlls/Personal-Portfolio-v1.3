@@ -1,26 +1,24 @@
-import erentlanding from './landing.PNG';
-import erentabout from './about.PNG';
-import erentlogin from './login.PNG';
-import erentsignup from './sign-up.PNG';
-import erentupgrade from './upgrade.PNG';
+import erentlanding from '../../projects/project-placeholder.png';
+import erentabout from '../../projects/project-placeholder.png';
+import erentlogin from '../../projects/project-placeholder.png';
+import erentsignup from '../../projects/project-placeholder.png';
+import erentupgrade from '../../projects/project-placeholder.png';
 
-import erentadmindashboard from './admin/dashboard.PNG';
-import erentadmindashboard2 from './admin/dashboard2.PNG';
-import erentadminhostdetails from './admin/host-details.PNG';
-import erentadminhostlist from './admin/host-list.PNG';
-import erentadminlogin from './admin/login.PNG';
-import erentadminpropertylist from './admin/property-list.PNG';
-import erentadminprofile from './admin/profile.PNG';
-import erentadminsettings from './admin/settings.PNG';
+import erentadmindashboard from '../../projects/project-placeholder.png';
+import erentadmindashboard2 from '../../projects/project-placeholder.png';
+import erentadminhostdetails from '../../projects/project-placeholder.png';
+import erentadminhostlist from '../../projects/project-placeholder.png';
+import erentadminlogin from '../../projects/project-placeholder.png';
+import erentadminpropertylist from '../../projects/project-placeholder.png';
+import erentadminprofile from '../../projects/project-placeholder.png';
+import erentadminsettings from '../../projects/project-placeholder.png';
 
-import erenthostdashboard1 from './host/dashboard1.PNG';
-import erenthostdashboard2 from './host/dashboard2.PNG';
-import erenthostlistproperty from './host/list-property.PNG';
-import erenthostpropertydetails1 from './host/property-details1.PNG';
-import erenthostpropertydetails2 from './host/property-details2.PNG';
-import erenthostpropertylist from './host/property-list.PNG';
-
-
+import erenthostdashboard1 from '../../projects/project-placeholder.png';
+import erenthostdashboard2 from '../../projects/project-placeholder.png';
+import erenthostlistproperty from '../../projects/project-placeholder.png';
+import erenthostpropertydetails1 from '../../projects/project-placeholder.png';
+import erenthostpropertydetails2 from '../../projects/project-placeholder.png';
+import erenthostpropertylist from '../../projects/project-placeholder.png';
 
 export const erentImages = [
     { img: erentlanding, type: "public", caption: "Landing Page" },
@@ -45,5 +43,4 @@ export const erentImages = [
     { img: erentadminprofile, type: "admin", caption: "" },
     { img: erentadmindashboard, type: "admin", caption: "" },
     { img: erentadminsettings, type: "admin", caption: "" },
-
-]
+];

@@ -1,4 +1,4 @@
-import Profile from '../../assets/images/pfp.jpg';
+import Profile from '../../assets/profile-placeholder.jpg';
 
 function HeroImage({ theme }) {
   const isBlack = theme === 'black';

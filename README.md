@@ -1,6 +1,6 @@
 # Personal Portfolio v1.3
 
-![Portfolio Preview](./public/image.png)
+![Portfolio Preview](./public/readme.jpeg)
 
 A responsive personal portfolio built with React 19 and Vite, featuring client-side routing and Bootstrap 5 components.
 

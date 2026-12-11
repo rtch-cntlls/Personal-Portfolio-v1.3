@@ -74,8 +74,8 @@ function Nav({ theme, toggleTheme }) {
         }} 
       />
       <div className="d-flex flex-column lh-1">
-        <span className={`logo ${isBlack ? 'text-light' : 'text-dark'}`}>RTCH</span>
-        <span className="text-secondary logo">CNTLLS</span>
+        <span className={`logo ${isBlack ? 'text-light' : 'text-dark'}`}>PORT</span>
+        <span className="text-secondary logo">FOLIO</span>
       </div>
     </a>
   );
@@ -152,7 +152,7 @@ function Nav({ theme, toggleTheme }) {
 
             <div className="d-flex align-items-center gap-3 ms-4">
               <a 
-                href="mailto:rtchcntlls@gmail.com" 
+                href="" 
                 className={`btn btn-sm rounded-pill px-4 py-2 fw-semibold d-inline-flex align-items-center gap-2 ${isBlack ? 'btn-light text-dark' : 'btn-dark text-light'}`}
                 style={{ fontSize: '0.875rem' }}
               >
@@ -223,7 +223,7 @@ function Nav({ theme, toggleTheme }) {
 
           <div className="pt-3 border-top border-secondary border-opacity-10">
             <a 
-              href="mailto:rtchcntlls@gmail.com" 
+              href="" 
               className={`w-100 btn rounded-pill py-2 fw-semibold d-inline-flex align-items-center justify-content-center gap-2 ${isBlack ? 'btn-light text-dark' : 'btn-dark text-light'}`}
               data-bs-dismiss="offcanvas"
             >
